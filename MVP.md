@@ -1,0 +1,15 @@
+# Requisitos
+- Login Social
+- Criação de um desafio diário (com data de começo e fim)
+- Chamar pessoas para competir
+  - Convite de uso único (qualquer pessoa que acessar pode participar)
+  - Convite por e-mail (somente o dono do e-mail pode entrar no grupo)
+- Marcar ponto de desafio
+  - Opção de somente um por dia
+  - Limite de pontos
+  - Enviar foto e mensagem
+  - Opção de compartilhar em redes sociais
+    - WhatsApp
+    - Insta
+- Produzir resultado do desafio
+  - Ao final do período do desafio verifique qual ou quais pessoas fizeram mais pontos
